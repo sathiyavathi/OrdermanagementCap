@@ -1,0 +1,63 @@
+post http://localhost:4004/odata/v4/shop/Customers
+Content-Type: application/json
+
+{
+    "ID":"",
+    "name":"name2",
+    "email":"email@gmail.com",
+    "phone":"434545"
+}
+###
+
+POST http://localhost:4004/odata/v4/shop/Customers(ID='e64bb133-4d50-466b-9d04-72df9e3b88bb',IsActiveEntity=false)/draftActivate
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/shop/Customers?$filter=IsActiveEntity eq false
+###
+
+post http://localhost:4004/odata/v4/shop/dbProducts
+Content-Type: application/json
+
+{
+    "ID":"",
+    "name":"productB",
+    "price":1,
+    "stock":50
+}
+###
+
+###
+post http://localhost:46267/odata/v4/shop/Orders
+Content-Type: application/json
+
+
+{
+  "orderDate": "2025-05-22",
+  "totalAmount": 0,
+  "customer_ID": "b83be615-8f79-408b-a7e6-0ec815e37299",
+  "items": [
+    {
+      "quantity": 12,
+      "price": 10.4,
+      "product_ID": "9628d770-5929-4bb1-b41d-f43b5c9786a7"
+    }
+  ]
+}
+
+##
+
+###
+###
+get http://localhost:42277/odata/v4/shop/Customers
+
+## 
+post http://localhost:42277/odata/v4/shop/Customers
+Content-Type: application/json
+
+{
+    "ID":"",
+    "name":"name",
+    "email":"email@emaol.com",
+    "phone":"434545"
+}
